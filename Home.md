@@ -1,1 +1,1 @@
-Welcome to the wiki.brisberg.dev wiki!
+Welcome to wiki.brisberg.dev Wiki!
